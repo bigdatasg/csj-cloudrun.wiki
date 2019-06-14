@@ -19,13 +19,28 @@ Note: The environment variable must already exist or have been set else will ret
 echo $<name_of_environment_variable>
 ```
 
-2. Prepend a filepath to the PATH environment variable:
+2. Set an Environment Variable:
 ```
-export PATH=<file_path>:$PATH
+export NAME_OF_VARIABLE=VALUE
 ```
 
 3. Print the current working directory.
 Tip: Use it to refer to a desired file path relative to the directory you are currently in.
 ```
 $PWD
+```
+
+4. Create a new folder/directory in the current folder/directory
+```
+mkdir NAME_OF_DIRECTORY
+```
+
+5. Switch to a folder/directory 
+```
+cd PATH_TO_DIRECTORY
+```
+
+6. Switch to a folder/directory inside the current folder/directory
+```
+cd NAME_OF_DIRECTORY
 ```
