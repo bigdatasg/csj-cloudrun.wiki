@@ -1,5 +1,5 @@
 ## Lab Steps:
-**Prepared from lab qwiklabs: Hello Cloud Run**
+**Prepared from lab Qwiklabs: Hello Cloud Run**
 #### Start GCP and open CloudShell:
     - Optional: List the active account: gcloud auth list
     - Optional: Show the currently used ProjectID: gcloud config list project
